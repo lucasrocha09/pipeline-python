@@ -24,6 +24,7 @@ jobs:
 
       - name: Rodar testes
         run: pytest -v
+
   build:
     runs-on: ubuntu-latest
     needs: test
@@ -46,4 +47,4 @@ jobs:
         with:
           name: calculadora-dist
           path: dist/
-        if-no-files-found: error
+          if-no-files-found: error
